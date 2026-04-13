@@ -1,0 +1,43 @@
+[INFO] Loading train dataset
+[INFO] Applying labeling rules to train dataset
+[INFO] Saving train dataset to data\train\train_multiclass.csv
+
+==============================
+Train Distribution
+==============================
+Legitimate: 8306 (88.4%)
+OTP_Banking_Scam: 72 (0.8%)
+Financial_Scam: 37 (0.4%)
+Job_Work_Scam: 148 (1.6%)
+Prize_Reward_Scam: 241 (2.6%)
+Phishing_Link_Scam: 245 (2.6%)
+Other_Scam: 342 (3.6%)
+
+Total messages: 9391
+
+==============================
+Sample Messages per Class
+==============================
+
+[OTP_Banking_Scam - 5 Examples]
+ - Sppok up ur mob with a Halloween collection of nokia logo&pic message plus a FREE eerie tone, txt CARD SPOOK to 8007
+ - Your ICICI Bank KYC will expire in 24 hours. Update here: http://kyc-update591.com
+ - REMINDER FROM O2: To get 2.50 pounds free call credit and details of great offers pls reply 2 this text with your valid name, house no and postcode
+ - WE WILL HOLD YOUR PAYTM AMOUNT AFTER SOMETIME COMPLETE YOUR PAYTM KYC PAYTM OFFICE PH 6299257179
+ - Tone Club: Your subs has now expired 2 re-sub reply MONOC 4 monos or POLYC 4 polys 1 weekly @ 150p per week Txt STOP 2 stop This msg free Stream 0871212025016
+
+[Financial_Scam - 5 Examples]
+ - You are guaranteed the latest Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word: COLLECT to No: 83355! IBHltd LdnW15H 150p/Mtmsgrcvd18
+ - 500 New Mobiles from 2004, MUST GO! Txt: NOKIA to No: 89545 & collect yours today!From ONLY £1 www.4-tc.biz 2optout 087187262701.50gbp/mtmsg18 TXTAUCTION
+ - NO EMI TILL POSSESSION. Today group on Noida Exprsway offer once upon life time offer 2BR-930sft-Rs15, 046pm Sample appt ready 5min from Amity 9999975317
+Traceback (most recent call last):
+  File "C:\Users\shiva\Desktop\ScamShield\scamshield-ai\scripts\label_scam_types.py", line 134, in <module>
+    main()
+  File "C:\Users\shiva\Desktop\ScamShield\scamshield-ai\scripts\label_scam_types.py", line 131, in main
+    print_statistics(df, split)
+  File "C:\Users\shiva\Desktop\ScamShield\scamshield-ai\scripts\label_scam_types.py", line 119, in print_statistics
+    print(f" - {txt}")
+  File "C:\Users\shiva\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\ufffd' in position 51: character maps to <undefined>

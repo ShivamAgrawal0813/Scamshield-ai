@@ -1,0 +1,10 @@
+{
+    "accuracy": 0.8283261802575107,
+    "precision_macro": 0.8326645607444719,
+    "recall_macro": 0.7544566635176638,
+    "f1_macro": 0.7738108558697793,
+    "precision_weighted": 0.8539472972268197,
+    "recall_weighted": 0.8283261802575107,
+    "f1_weighted": 0.8216668608411393,
+    "classification_report": "                    precision    recall  f1-score   support\n\n  OTP_Banking_Scam       0.85      0.79      0.81        14\n    Financial_Scam       0.67      0.40      0.50         5\n     Job_Work_Scam       1.00      0.97      0.99        35\n Prize_Reward_Scam       0.68      0.88      0.77        41\nPhishing_Link_Scam       1.00      0.55      0.71        51\n        Other_Scam       0.80      0.94      0.87        87\n\n          accuracy                           0.83       233\n         macro avg       0.83      0.75      0.77       233\n      weighted avg       0.85      0.83      0.82       233\n"
+}

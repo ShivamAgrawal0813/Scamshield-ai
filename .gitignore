@@ -1,0 +1,27 @@
+```text
+# Python Environments
+venv/
+.env
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+# Jupyter
+.ipynb_checkpoints/
+# Datasets & Models (prevent large binary uploads)
+data/raw/
+data/processed/
+models/*.bin
+models/*.pt
+models/*.pth
+models/*.h5
+models/checkpoints
+models/scam_type_checkpoints
+models
+
+rag/embeddings/faiss_index
+rag/knowledge_base
+
+# OS specific files
+.DS_Store
+Thumbs.db

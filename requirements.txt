@@ -1,0 +1,17 @@
+transformers
+datasets
+torch
+pandas
+numpy
+scikit-learn
+sentence-transformers
+faiss-cpu
+chromadb
+langchain
+fastapi
+uvicorn
+streamlit
+tqdm
+python-dotenv
+matplotlib
+seaborn
